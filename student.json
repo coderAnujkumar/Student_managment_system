@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Anuj Kumar",
+    "age": 23,
+    "grade": "A",
+    "id": 1759118187675
+  },
+  {
+    "name": "aryan",
+    "age": 22,
+    "grade": "A+",
+    "id": 1759118294606
+  },
+  {
+    "name": "shefali",
+    "age": 21,
+    "grade": "B",
+    "id": 1759118335374
+  },
+  {
+    "name": "Rushab",
+    "age": 23,
+    "grade": "A",
+    "id": 1759118362437
+  },
+  {
+    "name": "chinmay",
+    "age": 22,
+    "grade": "B+",
+    "id": 1759118504851
+  },
+  {
+    "name": "Rohit",
+    "age": 22,
+    "grade": "A+",
+    "id": 1759118565883
+  },
+  {
+    "name": "abhash",
+    "age": 23,
+    "grade": "F",
+    "id": 1759118612029
+  }
+]
